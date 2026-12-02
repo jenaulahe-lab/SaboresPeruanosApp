@@ -13,7 +13,7 @@ public class FrmMenuPrincipal extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(FrmMenuPrincipal.class.getName());
 
     /**
-     * Creates new form FrmMenuPrincipal
+     * Creates new form FrmLogin
      */
     public FrmMenuPrincipal() {
         initComponents();
@@ -28,21 +28,86 @@ public class FrmMenuPrincipal extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        lblTituloMenu = new javax.swing.JLabel();
+        jLabel1 = new javax.swing.JLabel();
+        jSeparator1 = new javax.swing.JSeparator();
+        btnPedidos = new javax.swing.JButton();
+        btnCocina = new javax.swing.JButton();
+        btnCaja = new javax.swing.JButton();
+        btnProductos = new javax.swing.JButton();
+        btnMesas = new javax.swing.JButton();
+        btnReportes = new javax.swing.JButton();
+        jSeparator2 = new javax.swing.JSeparator();
+        btnCerrarSesion = new javax.swing.JButton();
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
-        );
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("SABORES PERUANOS - MENÚ PRINCIPAL");
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblTituloMenu.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblTituloMenu.setForeground(new java.awt.Color(196, 154, 80));
+        lblTituloMenu.setText("RESTAURANTE \"SABORES PERUANOS\" S.A.C.");
+        getContentPane().add(lblTituloMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 20, -1, -1));
+
+        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel1.setText("USUARIO: ADMIN    ROL: ADMINISTRACIÓN");
+        getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 50, -1, -1));
+
+        jSeparator1.setForeground(new java.awt.Color(196, 154, 80));
+        getContentPane().add(jSeparator1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 80, 570, -1));
+
+        btnPedidos.setBackground(new java.awt.Color(41, 45, 50));
+        btnPedidos.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnPedidos.setForeground(new java.awt.Color(196, 154, 80));
+        btnPedidos.setText("REGISTRO DE PEDIDOS");
+        getContentPane().add(btnPedidos, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 130, 160, 60));
+
+        btnCocina.setBackground(new java.awt.Color(41, 45, 50));
+        btnCocina.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnCocina.setForeground(new java.awt.Color(196, 154, 80));
+        btnCocina.setText("MONITOR DE COCINA");
+        getContentPane().add(btnCocina, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 130, 160, 60));
+
+        btnCaja.setBackground(new java.awt.Color(41, 45, 50));
+        btnCaja.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnCaja.setForeground(new java.awt.Color(196, 154, 80));
+        btnCaja.setText("CAJA Y COMPROBANTES");
+        btnCaja.addActionListener(this::btnCajaActionPerformed);
+        getContentPane().add(btnCaja, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 130, 160, 60));
+
+        btnProductos.setBackground(new java.awt.Color(41, 45, 50));
+        btnProductos.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnProductos.setForeground(new java.awt.Color(196, 154, 80));
+        btnProductos.setText("CATÁLOGO DE PLATOS");
+        getContentPane().add(btnProductos, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 220, 160, 60));
+
+        btnMesas.setBackground(new java.awt.Color(41, 45, 50));
+        btnMesas.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnMesas.setForeground(new java.awt.Color(196, 154, 80));
+        btnMesas.setText("CONTROL DE MESAS");
+        getContentPane().add(btnMesas, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 220, 160, 60));
+
+        btnReportes.setBackground(new java.awt.Color(41, 45, 50));
+        btnReportes.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnReportes.setForeground(new java.awt.Color(196, 154, 80));
+        btnReportes.setText("REPORTES DE VENTAS");
+        getContentPane().add(btnReportes, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 220, 160, 60));
+
+        jSeparator2.setForeground(new java.awt.Color(196, 154, 80));
+        getContentPane().add(jSeparator2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 320, 570, -1));
+
+        btnCerrarSesion.setBackground(new java.awt.Color(102, 0, 0));
+        btnCerrarSesion.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnCerrarSesion.setForeground(new java.awt.Color(255, 255, 255));
+        btnCerrarSesion.setText("CERRAR SESIÓN");
+        getContentPane().add(btnCerrarSesion, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 350, 130, 30));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnCajaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCajaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnCajaActionPerformed
 
     /**
      * @param args the command line arguments
@@ -70,5 +135,16 @@ public class FrmMenuPrincipal extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    public javax.swing.JButton btnCaja;
+    public javax.swing.JButton btnCerrarSesion;
+    public javax.swing.JButton btnCocina;
+    public javax.swing.JButton btnMesas;
+    public javax.swing.JButton btnPedidos;
+    public javax.swing.JButton btnProductos;
+    public javax.swing.JButton btnReportes;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JSeparator jSeparator1;
+    private javax.swing.JSeparator jSeparator2;
+    private javax.swing.JLabel lblTituloMenu;
     // End of variables declaration//GEN-END:variables
 }

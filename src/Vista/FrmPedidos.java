@@ -28,18 +28,178 @@ public class FrmPedidos extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        lblTituloPedidos = new javax.swing.JLabel();
+        jSeparator1 = new javax.swing.JSeparator();
+        lblModalidad = new javax.swing.JLabel();
+        jComboBox1 = new javax.swing.JComboBox<>();
+        lblMesa = new javax.swing.JLabel();
+        cboMesa = new javax.swing.JComboBox<>();
+        lblEnvio = new javax.swing.JLabel();
+        txtTarifaEnvio = new javax.swing.JTextField();
+        lblCliente = new javax.swing.JLabel();
+        txtCliente = new javax.swing.JTextField();
+        lblDireccion = new javax.swing.JLabel();
+        txtDireccion = new javax.swing.JTextField();
+        jSeparator2 = new javax.swing.JSeparator();
+        lblPlato = new javax.swing.JLabel();
+        cboPlato = new javax.swing.JComboBox<>();
+        lblCantPlato = new javax.swing.JLabel();
+        txtCantPlato = new javax.swing.JTextField();
+        btnAgregarPlato = new javax.swing.JButton();
+        lblBebida = new javax.swing.JLabel();
+        cboBebida = new javax.swing.JComboBox<>();
+        lblCantBebida = new javax.swing.JLabel();
+        txtCantBebida = new javax.swing.JTextField();
+        btnAgregarBebida = new javax.swing.JButton();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        tblDetallePedido = new javax.swing.JTable();
+        btnQuitar = new javax.swing.JButton();
+        lblSubtotal = new javax.swing.JLabel();
+        txtSubtotal = new javax.swing.JTextField();
+        jSeparator3 = new javax.swing.JSeparator();
+        btnRegistrarPedido = new javax.swing.JButton();
+        btnVolver = new javax.swing.JButton();
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
-        );
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("SABORES PERUANOS - REGISTRO DE PEDIDOS");
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblTituloPedidos.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblTituloPedidos.setForeground(new java.awt.Color(196, 154, 80));
+        lblTituloPedidos.setText("REGISTRO DE PEDIDOS - SABORES PERUANOS");
+        getContentPane().add(lblTituloPedidos, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 20, -1, -1));
+
+        jSeparator1.setForeground(new java.awt.Color(196, 154, 80));
+        getContentPane().add(jSeparator1, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 53, 630, 10));
+
+        lblModalidad.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblModalidad.setForeground(new java.awt.Color(23, 26, 30));
+        lblModalidad.setText("Modalidad:");
+        getContentPane().add(lblModalidad, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 80, -1, -1));
+
+        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Salón", "Para llevar", "Delivery" }));
+        getContentPane().add(jComboBox1, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 77, -1, -1));
+
+        lblMesa.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblMesa.setForeground(new java.awt.Color(23, 26, 30));
+        lblMesa.setText("Mesa:");
+        getContentPane().add(lblMesa, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 80, -1, -1));
+
+        cboMesa.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Mesa 01", "Mesa 02", "Mesa 03", "Mesa 04" }));
+        getContentPane().add(cboMesa, new org.netbeans.lib.awtextra.AbsoluteConstraints(350, 77, -1, -1));
+
+        lblEnvio.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblEnvio.setForeground(new java.awt.Color(23, 26, 30));
+        lblEnvio.setText("Tarifa Envío:");
+        getContentPane().add(lblEnvio, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 80, -1, -1));
+
+        txtTarifaEnvio.setText("0.00");
+        getContentPane().add(txtTarifaEnvio, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 77, -1, -1));
+
+        lblCliente.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblCliente.setForeground(new java.awt.Color(23, 26, 30));
+        lblCliente.setText("Cliente:");
+        getContentPane().add(lblCliente, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 117, -1, -1));
+        getContentPane().add(txtCliente, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 114, 130, -1));
+
+        lblDireccion.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblDireccion.setForeground(new java.awt.Color(23, 26, 30));
+        lblDireccion.setText("Dirección:");
+        getContentPane().add(lblDireccion, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 117, -1, -1));
+        getContentPane().add(txtDireccion, new org.netbeans.lib.awtextra.AbsoluteConstraints(371, 114, 140, -1));
+
+        jSeparator2.setForeground(new java.awt.Color(196, 154, 80));
+        getContentPane().add(jSeparator2, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 150, 630, 10));
+
+        lblPlato.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblPlato.setForeground(new java.awt.Color(23, 26, 30));
+        lblPlato.setText("Plato:");
+        getContentPane().add(lblPlato, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 170, -1, -1));
+
+        cboPlato.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Ceviche Clásico - S/ 35.00", "Lomo Saltado - S/ 32.00", "Ají de Gallina - S/ 28.00", "Arroz con Mariscos - S/ 34.00" }));
+        getContentPane().add(cboPlato, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 167, -1, -1));
+
+        lblCantPlato.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblCantPlato.setForeground(new java.awt.Color(23, 26, 30));
+        lblCantPlato.setText("Cant:");
+        getContentPane().add(lblCantPlato, new org.netbeans.lib.awtextra.AbsoluteConstraints(350, 170, -1, -1));
+
+        txtCantPlato.setText("1");
+        getContentPane().add(txtCantPlato, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 167, -1, -1));
+
+        btnAgregarPlato.setBackground(new java.awt.Color(23, 26, 30));
+        btnAgregarPlato.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnAgregarPlato.setForeground(new java.awt.Color(255, 255, 255));
+        btnAgregarPlato.setText("+ Agregar Plato");
+        getContentPane().add(btnAgregarPlato, new org.netbeans.lib.awtextra.AbsoluteConstraints(540, 167, -1, -1));
+
+        lblBebida.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblBebida.setForeground(new java.awt.Color(23, 26, 30));
+        lblBebida.setText("Bebida:");
+        getContentPane().add(lblBebida, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 210, -1, -1));
+
+        cboBebida.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Chicha Morada (1L) - S/ 12.00", "Limonada Frozen - S/ 10.00", "Maracuyá (1L) - S/ 12.00", "Inca Kola 500 ml - S/ 6.00" }));
+        getContentPane().add(cboBebida, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 210, -1, -1));
+
+        lblCantBebida.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblCantBebida.setForeground(new java.awt.Color(23, 26, 30));
+        lblCantBebida.setText("Cant:");
+        getContentPane().add(lblCantBebida, new org.netbeans.lib.awtextra.AbsoluteConstraints(350, 213, -1, -1));
+
+        txtCantBebida.setText("1");
+        getContentPane().add(txtCantBebida, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 210, -1, -1));
+
+        btnAgregarBebida.setBackground(new java.awt.Color(41, 45, 50));
+        btnAgregarBebida.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnAgregarBebida.setForeground(new java.awt.Color(255, 255, 255));
+        btnAgregarBebida.setText("+ Agregar Bebida");
+        getContentPane().add(btnAgregarBebida, new org.netbeans.lib.awtextra.AbsoluteConstraints(540, 210, -1, -1));
+
+        tblDetallePedido.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        tblDetallePedido.setForeground(new java.awt.Color(102, 0, 0));
+        tblDetallePedido.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null}
+            },
+            new String [] {
+                "Código ", "Producto", "Cantidad", "P. Unitario", "Subtotal"
+            }
+        ));
+        jScrollPane1.setViewportView(tblDetallePedido);
+
+        getContentPane().add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 250, 630, 130));
+
+        btnQuitar.setBackground(new java.awt.Color(41, 45, 50));
+        btnQuitar.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnQuitar.setForeground(new java.awt.Color(255, 255, 255));
+        btnQuitar.setText("Quitar Producto");
+        getContentPane().add(btnQuitar, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 400, -1, -1));
+
+        lblSubtotal.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblSubtotal.setForeground(new java.awt.Color(23, 26, 30));
+        lblSubtotal.setText("Subtotal Pedido (S/):");
+        getContentPane().add(lblSubtotal, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 400, -1, -1));
+
+        txtSubtotal.setText("0.00");
+        getContentPane().add(txtSubtotal, new org.netbeans.lib.awtextra.AbsoluteConstraints(620, 397, -1, -1));
+
+        jSeparator3.setForeground(new java.awt.Color(196, 154, 80));
+        getContentPane().add(jSeparator3, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 446, 630, 10));
+
+        btnRegistrarPedido.setBackground(new java.awt.Color(41, 45, 50));
+        btnRegistrarPedido.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnRegistrarPedido.setForeground(new java.awt.Color(196, 154, 80));
+        btnRegistrarPedido.setText("REGISTRAR PEDIDO");
+        getContentPane().add(btnRegistrarPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 470, -1, -1));
+
+        btnVolver.setBackground(new java.awt.Color(102, 0, 0));
+        btnVolver.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnVolver.setForeground(new java.awt.Color(255, 255, 255));
+        btnVolver.setText("VOLVER");
+        getContentPane().add(btnVolver, new org.netbeans.lib.awtextra.AbsoluteConstraints(600, 470, -1, -1));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -70,5 +230,36 @@ public class FrmPedidos extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    public javax.swing.JButton btnAgregarBebida;
+    public javax.swing.JButton btnAgregarPlato;
+    public javax.swing.JButton btnQuitar;
+    public javax.swing.JButton btnRegistrarPedido;
+    public javax.swing.JButton btnVolver;
+    public javax.swing.JComboBox<String> cboBebida;
+    public javax.swing.JComboBox<String> cboMesa;
+    public javax.swing.JComboBox<String> cboPlato;
+    public javax.swing.JComboBox<String> jComboBox1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JSeparator jSeparator1;
+    private javax.swing.JSeparator jSeparator2;
+    private javax.swing.JSeparator jSeparator3;
+    private javax.swing.JLabel lblBebida;
+    private javax.swing.JLabel lblCantBebida;
+    private javax.swing.JLabel lblCantPlato;
+    private javax.swing.JLabel lblCliente;
+    private javax.swing.JLabel lblDireccion;
+    private javax.swing.JLabel lblEnvio;
+    private javax.swing.JLabel lblMesa;
+    private javax.swing.JLabel lblModalidad;
+    private javax.swing.JLabel lblPlato;
+    private javax.swing.JLabel lblSubtotal;
+    private javax.swing.JLabel lblTituloPedidos;
+    public javax.swing.JTable tblDetallePedido;
+    public javax.swing.JTextField txtCantBebida;
+    public javax.swing.JTextField txtCantPlato;
+    public javax.swing.JTextField txtCliente;
+    public javax.swing.JTextField txtDireccion;
+    public javax.swing.JTextField txtSubtotal;
+    public javax.swing.JTextField txtTarifaEnvio;
     // End of variables declaration//GEN-END:variables
 }
